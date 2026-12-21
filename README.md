@@ -18,6 +18,11 @@ Cyber Essentials is the UK government-backed certification UK suppliers are most
 
 What Terraform cannot do (2-Step Verification in Cloud Identity or Workspace, separate admin accounts, anti-malware on Windows, allow listing on Linux, documenting firewall rules) is in the `manual_steps` output and the control map.
 
+## Registries
+
+- Terraform Registry: [oreondev/cyber-essentials/google](https://registry.terraform.io/modules/oreondev/cyber-essentials/google)
+- OpenTofu Registry: [oreondev/cyber-essentials/google](https://search.opentofu.org/module/oreondev/cyber-essentials/google)
+
 ## Usage
 
 ```hcl
@@ -51,4 +56,4 @@ Before applying to an existing folder:
 
 ## Licence
 
-Apache 2.0.
+MIT. See [LICENSE](LICENSE).
